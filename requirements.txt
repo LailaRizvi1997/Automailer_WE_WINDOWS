@@ -1,0 +1,7 @@
+gspread
+requests
+google-auth
+msal
+Jinja2
+pytube
+mammoth
